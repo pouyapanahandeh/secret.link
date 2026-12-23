@@ -13,11 +13,11 @@
   "dependencies": {
     "@secretlink/game-sdk": "workspace:*",
     "@secretlink/telemetry": "workspace:*",
-    "koa": "^2.15.0",
+    "koa": "^3.3.1",
     "@koa/router": "^13.1.0",
     "koa-bodyparser": "^4.4.0",
     "pino": "^9.5.0",
-    "zod": "^3.24.0"
+    "zod": "^4.6.6"
   },
   "devDependencies": {
     "@secretlink/config-tsconfig": "workspace:*",
